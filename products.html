@@ -7,24 +7,54 @@
     <link rel="stylesheet" href="./css_files/style.css"/>
   </head>
   <body>
-    <iframe
-      src="menu.html"
-      width="100%"
-      height="550"
-      style="border: none"></iframe>
+    <h1 class="title">Coffee Junkie</h1>
+    <div>
+      <p class="description">Welcome to our coffee shop!</p>
+      <img src="assets/coffee1.jpg" alt="Coffee" height="300" width="300" class="menu" />
+      <ul>
+        <li><a href="index.html" target="_top" class="menu">Home</a></li>
+        <li><a href="about_us.html" target="_top" class="menu">About Us</a></li>
+        <li><a href="contact.html" target="_top" class="menu">Contact</a></li>
+        <li><a href="products.html" target="_top" class="menu">Products</a></li>
+      </ul>
+    </div>
     <h2 class="pRedclass">Products</h2>
     <p>
       This is the contents page for our coffee shop. we will provide you with
       information about our menu, services, and special offers. Please explore
       the different sections to learn more about what we have to offer.
-      <p style="color:#fc0303;">This is red.</p>
     </p>
-    <ol>
-      <li>Espresso</li>
-      <li>Cappuccino</li>
-      <li>Latte</li>
-      <li>Mocha</li>
-      <li>Tea</li>
-    </ol>
+    <table class="tableClass">
+      <tr class="tableRowClass">
+        <th class="tableRowClass">Product</th>
+        <th class="tableRowClass">Description</th>
+        <th class="tableRowClass">Price</th>
+      </tr>
+      <tr>
+        <td class="tableRowClass">Espresso</td>
+        <td class="tableRowClass">A strong and bold coffee made by forcing hot water through finely ground coffee beans.</td>
+        <td class="tableRowClass">$2.50</td>
+      </tr>
+      <tr class="tableRowClass">
+        <td class="tableRowClass">Cappuccino</td>
+        <td class="tableRowClass">A classic Italian coffee drink made with equal parts espresso, steamed milk, and frothed milk.</td>
+        <td class="tableRowClass">$3.50</td>
+      </tr>
+      <tr class="tableRowClass">
+        <td class="tableRowClass">Latte</td>
+        <td class="tableRowClass">A creamy coffee drink made with espresso and steamed milk, topped with a small amount of frothed milk.</td>
+        <td class="tableRowClass">$3.75</td>
+      </tr>
+      <tr class="tableRowClass">
+        <td class="tableRowClass">Mocha</td>
+        <td class="tableRowClass">A delicious blend of espresso, steamed milk, and chocolate syrup, topped with whipped cream.</td>
+        <td class="tableRowClass">$4.00</td>
+      </tr>
+      <tr class="tableRowClass">
+        <td class="tableRowClass">Tea</td>
+        <td class="tableRowClass">A variety of teas available, including black, green, herbal, and chai.</td>
+        <td class="tableRowClass">$2.00</td>
+      </tr>
+    </table>
   </body>
 </html>

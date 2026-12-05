@@ -7,13 +7,40 @@
     <link rel="stylesheet" href="./css_files/style.css" />
   </head>
   <body>
-    <iframe
-      src="menu.html"
-      width="100%"
-      height="550"
-      style="border: none"></iframe>
+   <h1 class="title">Coffee Junkie</h1>
+    <div>
+      <p class="description">Welcome to our coffee shop!</p>
+      <img src="assets/coffee1.jpg" alt="Coffee" height="300" width="300" class="menu" />
+      <ul>
+        <li><a href="index.html" target="_top" class="menu">Home</a></li>
+        <li><a href="about_us.html" target="_top" class="menu">About Us</a></li>
+        <li><a href="contact.html" target="_top" class="menu">Contact</a></li>
+        <li><a href="products.html" target="_top" class="menu">Products</a></li>
+      </ul>
+    </div>
     <form>
-      <label for="First Name">First Name:</label>
+      <table class="tableContactClass">
+        <tr>
+          <th colspan="2">Contact Information</th>
+        </tr>
+        <tr>
+          <td><label for="First Name">First Name:</label></td>
+          <td><input type="text" id="First Name" name="First Name" /></td>
+        </tr>
+        <tr>
+          <td><label for="Last Name">Last Name:</label></td>
+          <td><input type="text" id="Last Name" name="Last Name" /></td>
+        </tr>
+        <tr>
+          <td><label for="Type your email">Type your email:</label></td>
+          <td><input type="email" id="Type your email" name="Type your email" /></td>
+        </tr>
+        <tr>
+          <td><label for="Type your message">Type your message:</label></td>
+          <td><textarea id="Type your message" name="Type your message"></textarea></td>
+        </tr>
+      </table>
+      <!-- <label for="First Name">First Name:</label>
       <input type="text" id="First Name" name="First Name" />
       <br />
       <br />
@@ -35,7 +62,7 @@
         name="Type your message" />
       <br />
       <br />
-      <input type="submit" value="Submit" />
+      <input type="submit" value="Submit" /> -->
     </form>
   </body>
 </html>

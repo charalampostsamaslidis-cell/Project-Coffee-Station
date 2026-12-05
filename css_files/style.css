@@ -9,8 +9,10 @@
 /* Paragraph */
 .description {
     color: #333333;
-    background-color: #03fcdb;
     line-height: 1.5;
+    font-size: 18px;
+    font-weight: bold;
+
 }
 
 /* Menu */
@@ -30,12 +32,12 @@
     display: block;
 }
 
-/* Product list */
+/* Product list
 .products {
     font-family: Arial;
     font-size: 18px;
     line-height: 1.8;
-}
+} */
 
 .footer {
     text-align: center;
@@ -44,6 +46,32 @@
     display:center;
 }
 
-p,a{
+a{
     text-align: center;
+    font-size: 18px;
 }
+
+.tableRowClass{
+    padding: 10px;
+    text-align: left;
+    border: 1px solid #ccc;
+}
+
+th{
+        text-align: center;
+}
+
+.tableClass {
+    border-collapse: collapse;
+}
+
+.tableContactClass {
+    border-spacing: 0 10px;
+}
+
+p,form {
+    font-size: 18px;
+}
+
+
+
