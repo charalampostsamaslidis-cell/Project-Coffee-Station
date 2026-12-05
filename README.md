@@ -1,3 +1,5 @@
+# George is a motherfucker!!!!
+
 # Coffee Junkie
 
 Coffee Junkie is a beginner-friendly, static website for a fictional coffee shop based in Thessaloniki, Greece. The project presents the coffee shop through multiple HTML pages and demonstrates basic web development concepts including page structure, navigation, tables, forms, local images, and shared CSS styling.
